@@ -1,0 +1,17 @@
+{
+  "baslik": "Yilbasi tatili: degerli bir orkide ve asansorsuz 4. kat",
+  "ham_talep": "Merhaba, ben Selin Kaya. 20 Aralik'ta Kapadokya'ya gidiyorum, 3 Ocak'ta donecegim. Kadikoy'de oturuyorum. Evde kocaman bir monstera, annemin hediyesi olan bir orkide (benim icin cok degerli!), 3 tane kucuk kaktus ve mutfakta bir saksi feslegen var. Apartmanda asansor yok, 4. kattayim. Sabah 11'den once evden cikmam lazim. Bitkilerime bakabilir misiniz?",
+  "yedek_yapi": {
+    "musteri_adi": "Selin Kaya",
+    "ilce": "Kadikoy",
+    "baslangic": "2026-12-20",
+    "bitis": "2027-01-03",
+    "bitkiler": [
+      {"ad": "Monstera", "tur": "monstera deliciosa", "boyut": "buyuk", "adet": 1},
+      {"ad": "Orkide", "tur": "orkide (phalaenopsis)", "boyut": "orta", "adet": 1},
+      {"ad": "Kaktus", "tur": "kaktus", "boyut": "kucuk", "adet": 3},
+      {"ad": "Feslegen", "tur": "feslegen", "boyut": "kucuk", "adet": 1}
+    ],
+    "ozel_notlar": "Orkide anne hediyesi, duygusal degeri yuksek. Asansorsuz 4. kat. Teslim alma 11:00'den once olmali."
+  }
+}

@@ -1,0 +1,180 @@
+12:55:49 | ======================================================================
+12:55:49 | YAPRAK PANSIYON  -  Bitkileriniz bizde, aklınız tatilde kalsın.
+12:55:49 | ======================================================================
+12:55:49 | Kadro:
+12:55:49 |   - Elif        Musteri Temsilcisi   -> Groq(openai/gpt-oss-120b)
+12:55:49 |   - Dr. Defne   Botanik Uzmani       -> Gemini(gemini-3.5-flash)
+12:55:49 |   - Murat       Lojistik Sorumlusu   -> Groq(openai/gpt-oss-120b)
+12:55:49 |   - Kerem       Finans Uzmani        -> Groq(openai/gpt-oss-120b)
+12:55:49 |   - Av. Zeynep  Hukuk Danismani      -> Gemini(gemini-3.5-flash)
+12:55:49 |   - Tahir Bey   CEO                  -> Gemini(gemini-3.5-flash)
+12:55:49 | ----------------------------------------------------------------------
+12:55:49 | GELEN TALEP:
+Merhaba, ben Selin Kaya. 20 Aralik'ta Kapadokya'ya gidiyorum, 3 Ocak'ta donecegim. Kadikoy'de oturuyorum. Evde kocaman bir monstera, annemin hediyesi olan bir orkide (benim icin cok degerli!), 3 tane kucuk kaktus ve mutfakta bir saksi feslegen var. Apartmanda asansor yok, 4. kattayim. Sabah 11'den once evden cikmam lazim. Bitkilerime bakabilir misiniz?
+12:55:50 | ----------------------------------------------------------------------
+12:55:50 | [ADIM 1] Elif (Musteri Temsilcisi)  |  model: Groq(openai/gpt-oss-120b)  |  1.27 sn
+12:55:50 | {
+  "musteri_adi": "Selin Kaya",
+  "ilce": "Kadikoy",
+  "baslangic": "2026-12-20",
+  "bitis": "2027-01-03",
+  "bitkiler": [
+    {
+      "ad": "monstera",
+      "tur": "monstera",
+      "boyut": "buyuk",
+      "adet": 1
+    },
+    {
+      "ad": "orkide",
+      "tur": "orkide",
+      "boyut": "orta",
+      "adet": 1
+    },
+    {
+      "ad": "kaktus",
+      "tur": "kaktus",
+      "boyut": "kucuk",
+      "adet": 3
+    },
+    {
+      "ad": "feslegen",
+      "tur": "feslegen",
+      "boyut": "orta",
+      "adet": 1
+    }
+  ],
+  "ozel_notlar": "Asansör yok, 4. kat, sabah 11'den önce evden çıkma ihtiyacı",
+  "gun_sayisi": 14
+}
+12:56:14 | ----------------------------------------------------------------------
+12:56:14 | [ADIM 2] Dr. Defne (Botanik Uzmani)  |  model: Gemini(gemini-3.5-flash)  |  23.62 sn
+12:56:14 | {
+  "bitkiler": [
+    {
+      "ad": "monstera",
+      "sulama": "Toprağın üst yüzeyi kurudukça haftada bir sulanması yeterlidir.",
+      "isik": "Parlak ancak dolaylı ışık alan seramızın orta bölümüne yerleştirilecektir.",
+      "risk": "dusuk"
+    },
+    {
+      "ad": "orkide",
+      "sulama": "Kök renkleri kontrol edilerek 7-10 günde bir daldırma yöntemiyle sulanacaktır.",
+      "isik": "Filtrelenmiş, yumuşak ışık alan özel bir rafa konulacaktır.",
+      "risk": "orta"
+    },
+    {
+      "ad": "kaktus",
+      "sulama": "14 günlük konaklama süresince yalnızca bir kez hafifçe sulanacaktır.",
+      "isik": "En çok ışık alan güney cephesi standına yerleştirilecektir.",
+      "risk": "dusuk"
+    },
+    {
+      "ad": "feslegen",
+      "sulama": "Toprağının kurumasına izin verilmeden 2-3 günde bir sulanacaktır.",
+      "isik": "Bol ışıklı ve havadar bir konumda muhafaza edilecektir.",
+      "risk": "orta"
+    }
+  ],
+  "ozel_bakim": [
+    "orkide",
+    "feslegen"
+  ],
+  "genel_not": "Sera ortamı nem ve sıcaklık açısından bitkiler için ideal olup, özel sulama rutini olan fesleğen ve orkideye ekstra özen gösterilecektir."
+}
+12:56:15 | ----------------------------------------------------------------------
+12:56:15 | [ADIM 3] Murat (Lojistik Sorumlusu)  |  model: Groq(openai/gpt-oss-120b)  |  1.45 sn
+12:56:15 | - Teslim alma: 2026‑12‑20, 09:00‑10:30, iklimlendirmeli küçük van  
+- Gerekli ekip: 3 kişi (sürücü + 2 plant‑taşıma görevlisi) – asansör yok, 4. kata merdivenle çıkılması ve hassas bitkilerin korunması için ekstra personel  
+- Hassas bitkiler (orkide, feslegen): hava geçiren, izoleli taşıma kutularına yerleştirilecek; kutu içinde nemli torf ve hafif sisli örtü kullanılacak, kutular sabitlenerek titreşim önlenecek  
+- Diğer bitkiler (monstera, kaktüs): dik duracak şekilde van içinde ayakta raflara yerleştirilecek, çarpma riskine karşı balonlu naylon ve koruyucu örtü ile sarılacak  
+- İade: 2027‑01‑03, 09:00‑10:30, aynı araç ve ekip ile geri yükleme yapılacak; hassas bitkiler aynı paketleme koşullarıyla taşınacak.
+12:56:16 | ----------------------------------------------------------------------
+12:56:16 | [ADIM 4] Kerem (Finans Uzmani)  |  model: Groq(openai/gpt-oss-120b)  |  0.9 sn
+12:56:16 | {
+  "gun": 14,
+  "kalemler": [
+    {
+      "bitki": "monstera",
+      "adet": 1,
+      "gunluk_birim": 60,
+      "tutar": 840
+    },
+    {
+      "bitki": "orkide",
+      "adet": 1,
+      "gunluk_birim": 50,
+      "tutar": 700
+    },
+    {
+      "bitki": "kaktus",
+      "adet": 3,
+      "gunluk_birim": 20,
+      "tutar": 840
+    },
+    {
+      "bitki": "feslegen",
+      "adet": 1,
+      "gunluk_birim": 50,
+      "tutar": 700
+    }
+  ],
+  "bakim_toplam": 3080,
+  "indirim": 308.0,
+  "tasima": 300,
+  "ara_toplam": 3072.0,
+  "kdv": 614.4,
+  "genel_toplam": 3686.4,
+  "aciklama": "14 gün konaklama süresince seçtiğiniz bitkiler: Monstera (1 adet × 60 TL/gün = 840 TL), Orkide (1 adet × 50 TL/gün = 700 TL), Kaktüs (3 adet × 20 TL/gün = 840 TL) ve Feslegen (1 adet × 50 TL/gün = 700 TL); bakım toplamı 3 080 TL. 14 gün ve üzeri konaklamada %10 uzun konaklama indirimi olarak 308 TL indirim uygulanmıştır. Taşıma ücreti 300 TL eklenmiştir. Ara toplam 3 072 TL üzerine %20 KDV 614,4 TL eklenmiştir. Genel toplam, KDV dahil 3 686,4 TL'dir."
+}
+12:56:40 | ----------------------------------------------------------------------
+12:56:40 | [ADIM 5] Av. Zeynep (Hukuk Danismani)  |  model: Gemini(gemini-3.5-flash)  |  24.04 sn
+12:56:40 | **Hizmet Sözleşmesi Maddeleri**
+
+1. **Hizmetin Kapsamı:** Yaprak Pansiyon, 20.12.2026 - 03.01.2027 tarihleri arasında Sayın Selin Kaya’ya ait adreste, sabah saat 11.00 öncesinde sağlanan erişim dâhilinde bitki bakım hizmetini toplam 3.686,4 TL hizmet bedeli karşılığında gerçekleştirmeyi taahhüt eder.
+
+2. **Teslim Anında Durum Tutanağı:** Bakım süreci başlamadan önce ve hizmet tamamlandığında tüm bitkilerin mevcut genel sağlık durumu taraflarca kontrol edilerek dijital veya yazılı durum tutanağı ile kayıt altına alınır.
+
+3. **Doğal Kayıplar ve Riskler:** Bitkilerin bünyesinde önceden var olan hastalıklar, ortam değişikliği stresi veya engellenemeyen doğal biyolojik kayıplardan Yaprak Pansiyon sorumlu tutulamaz.
+
+4. **Şirket İhmali ve Tazminat Sınırı:** Şirket ihmalinden kaynaklandığı somut delillerle kanıtlanan bitki kayıplarında ödenecek azami tazminat tutarı, zarar gören ilgili bitkinin bakım ücretinin 3 (üç) katını geçemez.
+
+5. **Adres ve Erişim Koşulları:** Hizmet alan, asansörü bulunmayan 4. kattaki adrese görevlinin sabah 11.00 öncesinde sorunsuz ve güvenli erişim sağlayabilmesi için gerekli giriş imkânlarını temin etmekle yükümlüdür.
+
+6. **İptal ve İade Koşulu:** Hizmet başlangıç tarihinden en az 48 saat önce yapılan iptal taleplerinde ödenen ücretin tamamı iade edilir; bu süreden sonraki iptallerde ise hizmet bedeli iadesi yapılmaz.
+12:56:41 | ----------------------------------------------------------------------
+12:56:41 | [ADIM 6] Tahir Bey (CEO)  |  model: Cevrimdisi (yedek yanit)  |  0.78 sn
+12:56:41 |   ! Uyari: Gemini istegi basarisiz: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent
+12:56:41 | Sayin Selin Kaya,
+
+1 monstera, 1 orkide, 3 kaktus, 1 feslegen icin 2026-12-20 - 2027-01-03 tarihleri arasindaki konaklama teklifimiz hazir.
+Toplam ucret: 3686.4 TL (KDV dahil).
+
+Lojistik:
+- Teslim alma: 2026‑12‑20, 09:00‑10:30, iklimlendirmeli küçük van  
+- Gerekli ekip: 3 kişi (sürücü + 2 plant‑taşıma görevlisi) – asansör yok, 4. kata merdivenle çıkılması ve hassas bitkilerin korunması için ekstra personel  
+- Hassas bitkiler (orkide, feslegen): hava geçiren, izoleli taşıma kutularına yerleştirilecek; kutu içinde nemli torf ve hafif sisli örtü kullanılacak, kutular sabitlenerek titreşim önlenecek  
+- Diğer bitkiler (monstera, kaktüs): dik duracak şekilde van içinde ayakta raflara yerleştirilecek, çarpma riskine karşı balonlu naylon ve koruyucu örtü ile sarılacak  
+- İade: 2027‑01‑03, 09:00‑10:30, aynı araç ve ekip ile geri yükleme yapılacak; hassas bitkiler aynı paketleme koşullarıyla taşınacak.
+
+Sozlesme ozeti:
+**Hizmet Sözleşmesi Maddeleri**
+
+1. **Hizmetin Kapsamı:** Yaprak Pansiyon, 20.12.2026 - 03.01.2027 tarihleri arasında Sayın Selin Kaya’ya ait adreste, sabah saat 11.00 öncesinde sağlanan erişim dâhilinde bitki bakım hizmetini toplam 3.686,4 TL hizmet bedeli karşılığında gerçekleştirmeyi taahhüt eder.
+
+2. **Teslim Anında Durum Tutanağı:** Bakım süreci başlamadan önce ve hizmet tamamlandığında tüm bitkilerin mevcut genel sağlık durumu taraflarca kontrol edilerek dijital veya yazılı durum tutanağı ile kayıt altına alınır.
+
+3. **Doğal Kayıplar ve Riskler:** Bitkilerin bünyesinde önceden var olan hastalıklar, ortam değişikliği stresi veya engellenemeyen doğal biyolojik kayıplardan Yaprak Pansiyon sorumlu tutulamaz.
+
+4. **Şirket İhmali ve Tazminat Sınırı:** Şirket ihmalinden kaynaklandığı somut delillerle kanıtlanan bitki kayıplarında ödenecek azami tazminat tutarı, zarar gören ilgili bitkinin bakım ücretinin 3 (üç) katını geçemez.
+
+5. **Adres ve Erişim Koşulları:** Hizmet alan, asansörü bulunmayan 4. kattaki adrese görevlinin sabah 11.00 öncesinde sorunsuz ve güvenli erişim sağlayabilmesi için gerekli giriş imkânlarını temin etmekle yükümlüdür.
+
+6. **İptal ve İade Koşulu:** Hizmet başlangıç tarihinden en az 48 saat önce yapılan iptal taleplerinde ödenen ücretin tamamı iade edilir; bu süreden sonraki iptallerde ise hizmet bedeli iadesi yapılmaz.
+
+Bitkileriniz bizde, aklınız tatilde kalsın.
+Yaprak Pansiyon - Tahir Bey, CEO
+
+[IC NOT] KARAR: ONAYLANDI
+12:56:41 | ======================================================================
+12:56:41 | Nihai teklif kaydedildi: ciktilar\teklif_20261220_125641.md

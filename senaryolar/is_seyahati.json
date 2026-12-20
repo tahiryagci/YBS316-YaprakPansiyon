@@ -1,0 +1,15 @@
+{
+  "baslik": "Kisa is seyahati, uzak ilce",
+  "ham_talep": "Iyi gunler, Burak Demir. 5 Ocak'ta Berlin'e 5 gunluk is seyahatine cikiyorum, 10 Ocak'ta donuyorum. Beylikduzu'nde yasiyorum. Iki tane orta boy pothos ve bir sukulent var. Kapici anahtari verebilir, ben sabah 7'de cikiyorum.",
+  "yedek_yapi": {
+    "musteri_adi": "Burak Demir",
+    "ilce": "Beylikduzu",
+    "baslangic": "2027-01-05",
+    "bitis": "2027-01-10",
+    "bitkiler": [
+      {"ad": "Pothos", "tur": "pothos", "boyut": "orta", "adet": 2},
+      {"ad": "Sukulent", "tur": "sukulent", "boyut": "kucuk", "adet": 1}
+    ],
+    "ozel_notlar": "Musteri 07:00'de cikiyor, anahtar kapicida."
+  }
+}
