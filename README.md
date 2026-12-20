@@ -1,6 +1,7 @@
 # 🌿 Yaprak Pansiyon — Ajanik Bitki Oteli
 
 > GitHub: https://github.com/tahiryagci/YBS316-YaprakPansiyon
+> Tanıtım videosu: https://youtu.be/2XU6ZgVAz2Q
 > YBS316 Nesne Yönelimli Programlama · Ajanik Şirket Ödevi
 > Ad Soyad: Tahir YAĞCI · Öğrenci No: 20230305019 · Şube: `<...>`
 
